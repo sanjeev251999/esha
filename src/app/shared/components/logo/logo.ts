@@ -25,15 +25,21 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
   `,
   styles: `
     @use 'tokens' as *;
-    :host { display: inline-flex; align-items: center; gap: 0.75rem; color: inherit; }
-    .logo-mark { width: 4.4rem; height: 4.4rem; flex-shrink: 0; border-radius: 50%; filter: drop-shadow(0 3px 8px rgba(90, 21, 32, 0.28)); }
+    :host { display: inline-flex; align-items: center; gap: 0.9rem; color: inherit; }
+    .logo-mark { width: 5.75rem; height: 5.75rem; flex-shrink: 0; border-radius: 50%; filter: drop-shadow(0 3px 8px rgba(90, 21, 32, 0.28)); }
     .words { display: flex; flex-direction: column; line-height: 1; }
-    .name { font-family: 'Cinzel', $font-display; font-weight: 700; font-size: 2rem; color: $maroon; letter-spacing: 0.08em; }
-    .sub { font-family: 'Cinzel', $font-display; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: $gold; margin-top: 0.3rem; }
+    .name { font-family: 'Cinzel', $font-display; font-weight: 700; font-size: 2.6rem; color: $maroon; letter-spacing: 0.08em; }
+    .sub { font-family: 'Cinzel', $font-display; font-size: 0.92rem; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: $gold; margin-top: 0.35rem; }
+    @include down($bp-lg) {
+      .logo-mark { width: 4.4rem; height: 4.4rem; }
+      .name { font-size: 1.9rem; }
+      .sub { font-size: 0.68rem; }
+    }
     @include down($bp-sm) {
-      .logo-mark { width: 3.6rem; height: 3.6rem; }
-      .name { font-size: 1.65rem; }
-      .sub { font-size: 0.6rem; }
+      :host { gap: 0.65rem; }
+      .logo-mark { width: 4rem; height: 4rem; }
+      .name { font-size: 1.7rem; }
+      .sub { font-size: 0.6rem; letter-spacing: 0.2em; }
     }
     :host(.on-dark) .name { color: #fff; }
     :host(.on-dark) .sub { color: $gold-light; }
