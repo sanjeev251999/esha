@@ -12,7 +12,7 @@ All images were resized, cropped and converted to WebP for fast loading.
 | File (in `src/assets/media/`) | Original title | Source | License | Link |
 | --- | --- | --- | --- | --- |
 | hero/hero-bg.webp | Makeup Brush | StockSnap | CC0 | https://stocksnap.io/photo/makeup-brush-EXKVSL1OHJ |
-| hero/hero-portrait.webp | Beauty Skincare | StockSnap | CC0 | https://stocksnap.io/photo/beauty-skincare-LRSAT4NCLS |
+| hero/hero-portrait.webp | Lip Filler Course London (bottom banner cropped) | Flickr | Public Domain Mark | https://www.flickr.com/photos/200099763@N08/53516818350 |
 | about/about-main.webp | Makeup artist brushes | rawpixel | CC0 | https://www.rawpixel.com/image/6022176/photo-image-public-domain-person-brushes |
 | about/about-secondary.webp | Woman Skin | StockSnap | CC0 | https://stocksnap.io/photo/woman-skin-3AECYIAEDE |
 | services/all-makeups.webp | Makeup Artist | StockSnap | CC0 | https://stocksnap.io/photo/makeup-artist-0VSOU0YJF6 |
