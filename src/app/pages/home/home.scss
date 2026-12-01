@@ -74,16 +74,6 @@
     text-align: left;
   }
 
-  h1 {
-    margin: 0;
-    line-height: 0;
-  }
-
-  .hero-logo {
-    width: clamp(190px, 46vw, 250px);
-    height: auto;
-    filter: drop-shadow(0 14px 28px rgba(90, 21, 32, 0.28));
-  }
 
   .pillars {
     font-family: $font-display;
