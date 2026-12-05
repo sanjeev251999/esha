@@ -35,10 +35,14 @@ export const SERVICES: SalonService[] = [
   {
     id: 'skin-treatments',
     name: 'Skin Treatments',
-    summary: 'Facials from herbal and gold to Hydra, Korean glass-skin and OxyGeneo, plus eye, nose, lip and neck care.',
+    summary: 'Facials and skin treatments for a fresh, healthy and glowing complexion.',
     description:
-      'We assess your skin and recommend the right facial or treatment for concerns like dullness, uneven tone, dark circles, pigmentation, blackheads and dryness — so your skin looks and feels its best.',
+      'From deep-cleansing facials to glow and hydration treatments, we assess your skin and recommend care for concerns like dullness, uneven tone, tanning and dryness — so your skin looks and feels its best. We also care for dark circles, pigmentation, blackheads and wrinkles around the eyes, nose, lips and neck.',
     highlights: [
+      'Skin assessment',
+      'Facials & clean-ups',
+      'Glow & hydration care',
+      'De-tan & brightening',
       'Herbal, fruit, gold, diamond & wine facials',
       'Charcoal, beer & Vitamin C facials',
       'Skin whitening & anti-ageing facials',
@@ -95,12 +99,14 @@ export const SERVICES: SalonService[] = [
   {
     id: 'hair-treatments',
     name: 'Hair Treatments',
-    summary: 'Hair fall, dandruff and scalp care, plus rebonding, smoothening, hair botox and nanoplastia.',
+    summary: 'Hair fall & hair loss treatment and scalp care for healthier, fuller-looking hair.',
     description:
-      'Worried about hair fall, dandruff, split ends or frizz? We assess your hair and scalp and recommend the treatment that suits you — from hair fall and hair growth care to straightening, smoothening and repair.',
+      'Worried about hair fall, thinning or a dry, itchy scalp? We assess your hair and scalp and recommend a hair loss and scalp treatment plan that suits you. We also offer dandruff and split-end care, rebonding, straightening, smoothening, hair botox and nanoplastia.',
     highlights: [
-      'Hair fall & hair growth treatment',
-      'Dandruff & scalp care',
+      'Hair fall & hair loss treatment',
+      'Scalp care',
+      'Hair growth treatment',
+      'Dandruff treatment',
       'Split-end & hair repair treatment',
       'Hair protein mask',
       'Rebonding & straightening',
@@ -221,11 +227,14 @@ export const SERVICES: SalonService[] = [
     name: 'All Makeups',
     summary: 'Bridal, reception, party and HD makeup — a flawless look for every occasion.',
     description:
-      'Your look should feel like you — only more radiant. From complete bridal makeup to engagement, reception and party looks, we design your makeup around your skin, outfit, jewellery and the occasion, with bridal hairdo and saree pre-pleating on request.',
+      'Your look should feel like you — only more radiant. From complete bridal makeup to engagement, reception and party looks, we design your makeup around your skin, outfit, jewellery and the occasion, with matching hairstyling and saree draping on request.',
     highlights: [
       'Bridal & reception makeup',
-      'Normal & party makeup',
-      'HD & glass-skin makeup',
+      'Engagement & party makeup',
+      'HD makeup',
+      'Hairstyling & draping',
+      'Normal makeup',
+      'Glass-skin makeup',
       'Waterproof makeup',
       'Hindu, Muslim & Christian bridal hairdo',
       'Saree pre-pleating',
