@@ -32,7 +32,7 @@ export const routes: Routes = [
     data: seo({
       title: 'Services – Laser, Skin, Hair, Makeup, Microblading & More',
       description:
-        'Laser treatment, body contouring & slimming, skin and hair treatments, Botox & fillers, microblading, tattoo and all makeups at Esha Aesthetic Centre, Nagercoil.',
+        'Laser, body contouring, facials, bleach & de-tan, threading & waxing, hair treatments, haircuts & colour, spa, Botox & fillers, microblading, tattoo, manicure & pedicure, mehndi and all makeups at Esha Aesthetic Centre, Nagercoil.',
     }),
   },
   {

@@ -131,11 +131,17 @@ export class About {
   protected readonly overview = [
     'Laser treatment',
     'Body contouring & slimming',
-    'Skin treatments',
+    'Skin treatments & facials',
+    'Bleach, de-tan & polishing',
+    'Threading & waxing',
     'Hair treatments',
+    'Haircuts, colour & styling',
+    'Spa & head massage',
     'Botox & fillers',
     'Microblading',
     'Tattoo',
+    'Manicure, pedicure & nail art',
+    'Mehndi & ear piercing',
     'All makeups',
   ];
 }

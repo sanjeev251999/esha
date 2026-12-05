@@ -23,6 +23,12 @@ All images were resized, cropped and converted to WebP for fast loading.
 | services/microblading.webp | Eyes Eyelashes | StockSnap | CC0 | https://stocksnap.io/photo/eyes-eyelashes-2B47ZJBEU3 |
 | services/skin-treatments.webp | Woman Skin | StockSnap | CC0 | https://stocksnap.io/photo/woman-skin-HIZNJOUVSY |
 | services/tattoo.webp | Free tattoo artist working image | rawpixel | CC0 | https://www.rawpixel.com/image/5908894/image-public-domain-hands-painting |
+| services/bleach-detan.webp | Beauty Skincare | StockSnap | CC0 | https://stocksnap.io/photo/beauty-skincare-K1I6IIHM5M |
+| services/threading-waxing.webp | Woman Skin | StockSnap | CC0 | https://stocksnap.io/photo/woman-skin-ETWN6UD9US |
+| services/haircuts-styling.webp | People Woman | StockSnap | CC0 | https://stocksnap.io/photo/people-woman-Y72F5HF9PT |
+| services/spa-massage.webp | Spa Wellness | StockSnap | CC0 | https://stocksnap.io/photo/spa-wellness-PL9R5H2KKH |
+| services/manicure-pedicure.webp | People Hands | StockSnap | CC0 | https://stocksnap.io/photo/people-hands-XX356Q6EI4 |
+| services/mehndi.webp | Untitled | rawpixel | CC0 | https://www.rawpixel.com/image/5922607/free-public-domain-cc0-photo |
 | offers/offers-banner.webp | Spa Concept | StockSnap | CC0 | https://stocksnap.io/photo/spa-concept-PN5KM1RHOG |
 
 The social-share image (`public/og-image.jpg`) is composed from `hero-portrait.webp`. Icons are from [Bootstrap Icons](https://icons.getbootstrap.com) (MIT License).
