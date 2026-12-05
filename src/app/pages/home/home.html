@@ -82,49 +82,6 @@
   </div>
 </section>
 
-<!-- ── ABOUT TEASER ─────────────────────────────────────────────────────── -->
-<section class="section about-teaser" aria-labelledby="about-title">
-  <div class="container">
-    <div class="row align-items-center g-4 g-lg-5">
-      <div class="col-lg-6 order-lg-2">
-        <app-section-heading
-          align="start"
-          eyebrow="Welcome to Esha"
-          title="A little paradise for"
-          accent="your beauty"
-          headingId="about-title"
-        />
-        <div appReveal>
-          <p class="lead-text">
-            {{ b.name }} brings beauty and aesthetic care together under one roof in Nagercoil. Whether you are preparing for your wedding,
-            caring for your skin and hair, or trying something new like microblading or a tattoo, we give every client personal attention and
-            honest advice.
-          </p>
-          <p class="text-body-secondary">
-            Our services include laser treatment, body contouring & slimming, skin and hair treatments, Botox & fillers,
-            microblading, tattoo and all makeups.
-          </p>
-          <a class="btn-link-maroon mt-2" routerLink="/about">Discover our story <app-icon name="arrow" /></a>
-        </div>
-      </div>
-      <div class="col-lg-6 order-lg-1">
-        <div class="collage" appReveal>
-          <div class="arch-frame main">
-            <img src="assets/media/about/about-main.webp" alt="Makeup artist with a professional brush set" width="720" height="900" loading="lazy" decoding="async" />
-          </div>
-          <div class="round secondary">
-            <img src="assets/media/about/about-secondary.webp" alt="Woman applying skin care cream with a towel wrap" width="600" height="600" loading="lazy" decoding="async" />
-          </div>
-          <div class="quote">
-            <app-icon name="flower" size="1.4rem" />
-            <span>Beauty that feels like <em>you</em></span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ── SERVICES ─────────────────────────────────────────────────────────── -->
 <section class="section bg-cream" aria-labelledby="services-title">
   <div class="container">
@@ -241,5 +198,48 @@
     <h2 id="insta-title" class="display-title">Follow our <em>latest looks</em></h2>
     <p class="lead-text mx-auto">See our latest work, offers and behind-the-scenes moments on Instagram.</p>
     <a class="btn-esha btn-maroon" [href]="b.instagramUrl" target="_blank" rel="noopener"><app-icon name="instagram" /> {{ b.instagramHandle }}</a>
+  </div>
+</section>
+
+<!-- ── ABOUT TEASER ─────────────────────────────────────────────────────── -->
+<section class="section about-teaser" aria-labelledby="about-title">
+  <div class="container">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-lg-6 order-lg-2">
+        <app-section-heading
+          align="start"
+          eyebrow="Welcome to Esha"
+          title="A little paradise for"
+          accent="your beauty"
+          headingId="about-title"
+        />
+        <div appReveal>
+          <p class="lead-text">
+            {{ b.name }} brings beauty and aesthetic care together under one roof in Nagercoil. Whether you are preparing for your wedding,
+            caring for your skin and hair, or trying something new like microblading or a tattoo, we give every client personal attention and
+            honest advice.
+          </p>
+          <p class="text-body-secondary">
+            Our services include laser treatment, body contouring & slimming, skin and hair treatments, Botox & fillers,
+            microblading, tattoo and all makeups.
+          </p>
+          <a class="btn-link-maroon mt-2" routerLink="/about">Discover our story <app-icon name="arrow" /></a>
+        </div>
+      </div>
+      <div class="col-lg-6 order-lg-1">
+        <div class="collage" appReveal>
+          <div class="arch-frame main">
+            <img src="assets/media/about/about-main.webp" alt="Makeup artist with a professional brush set" width="720" height="900" loading="lazy" decoding="async" />
+          </div>
+          <div class="round secondary">
+            <img src="assets/media/about/about-secondary.webp" alt="Woman applying skin care cream with a towel wrap" width="600" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="quote">
+            <app-icon name="flower" size="1.4rem" />
+            <span>Beauty that feels like <em>you</em></span>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
