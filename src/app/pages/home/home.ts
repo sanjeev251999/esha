@@ -33,7 +33,7 @@ import { WhatsappService } from '../../core/services/whatsapp.service';
 })
 export class Home {
   protected readonly b = BUSINESS;
-  protected readonly featured = SERVICES.filter((s) => s.featured).slice(0, 6);
+  protected readonly featured = SERVICES;
   protected readonly offers = ACTIVE_OFFERS.slice(0, 3);
   protected readonly waLink = inject(WhatsappService).quickLink();
 
